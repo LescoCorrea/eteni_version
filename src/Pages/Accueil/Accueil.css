@@ -1,0 +1,169 @@
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* IMAGE BACKGROUND */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("../Accueil/img/hero-bg.jpg"); /* adapte le chemin */
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+
+/* OVERLAY (effet sombre premium) */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(10, 10, 30, 0.85),
+    rgba(10, 10, 30, 0.9)
+  );
+  z-index: 2;
+}
+
+/* CONTENU */
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  margin-top: 45px;
+  padding: 20px;
+}
+
+/* TITRE */
+.hero-title {
+  font-family: "Playfair Display", serif;
+  font-size: 6rem;
+  line-height: 1;
+  color: white;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* COULEUR GOLD */
+.gold-hero {
+  font-family: "Playfair Display", serif;
+  font-size: 6rem;
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 500;
+  color: #d2962d;
+}
+
+/* DESCRIPTION */
+.hero-description {
+  color: #f6f4eeb3;
+  font-weight: 300;
+  font-size: 1.220rem;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* BOUTONS */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: #d2962d;
+  color: #111722;
+  padding: 14px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.ic-users i{
+   color: #111722; 
+}
+
+.btn-primary:hover {
+  opacity: 0.85;
+}
+
+.btn-secondary {
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+  padding: 14px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 500;
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* STATS */
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat1{
+    margin-top: 6px;
+}
+
+.stat-number {
+  color: var(--accent);
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.nb-cont{
+  color: var(--accent);
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.stat-label {
+  color: rgba(255,255,255,0.6);
+  font-size: .875rem;
+  line-height: 1.25rem;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .hero-stats {
+    gap: 20px;
+  }
+}
