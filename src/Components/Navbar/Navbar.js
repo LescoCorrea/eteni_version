@@ -12,7 +12,7 @@ const Navbar = () => {
         
         {/* Logo */}
         <Link to="/" className="logo">
-          ⚖️ <span><span className="gold">ET</span>ENI</span>
+          ⚖️ <span><span className="gold-logo">ET</span>ENI</span>
         </Link>
 
         {/* Desktop nav */}
@@ -21,12 +21,12 @@ const Navbar = () => {
             Accueil
           </Link>
 
-          <Link to="/avocats" className={location.pathname === "/avocats" ? "active" : ""}>
-            Trouver un Avocat
+          <Link to="/offres" className={location.pathname === "/offres" ? "active" : ""}>
+            Offres 
           </Link>
 
           <Link to="/comment-ca-marche" className={location.pathname === "/comment-ca-marche" ? "active" : ""}>
-            Comment ça marche
+            Comment ça marche 
           </Link>
 
           <Link to="/faq" className={location.pathname === "/faq" ? "active" : ""}>

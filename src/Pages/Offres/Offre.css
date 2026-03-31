@@ -1,0 +1,333 @@
+/* HERO */
+.offre-hero {
+  padding: 120px 20px 80px;
+  text-align: center;
+  background: #0f0b1f;
+  color: white;
+}
+
+.offre-hero h1 {
+  font-size: 5rem;
+  line-height: 3rem;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: #f6f4ee;
+}
+
+.gold-offre{
+  font-size: 5rem;
+  line-height: 3rem;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  color: #d2962d;
+}
+
+.desc {
+  margin-top: 30px;
+  color: #f6f4ee99;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  line-height: 1.625;
+  text-align: center;
+}
+
+/* SECTION */
+.offre-section {
+  padding: 80px 20px;
+  background: #f9f8f6;
+}
+
+.offre-section.dark {
+  background: #f5f5f5;
+}
+
+.offre-section.center {
+  text-align: center;
+}
+
+.offre-section.center h2{
+    color: #151c28;
+   font-size: 45px;
+  line-height: 3rem;
+  font-family: "Playfair", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100; 
+    margin-bottom: 15px;
+}
+
+.gold-indi{
+     font-size: 45px;
+  line-height: 3rem;
+  font-family: "Playfair", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100; 
+    color: #d2962d;
+}
+
+/* CONTAINER */
+.offre-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+  align-items: center;
+}
+
+/* TEXT */
+.offre-left h2,
+.offre-right h2 {
+  color: #151c28;
+  font-size: 45px;
+  line-height: 3rem;
+  font-family: "Playfair", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.gold-off{
+   font-size: 45px;
+  line-height: 3rem;
+  font-family: "Playfair", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100; 
+    color: #d2962d;
+}
+
+.offre-right p{
+    color: #676f7e;
+    line-height: 1.625;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    font-family: "Source Sans 3", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.gold-ass{
+  color: #d2962d;
+  font-size: 45px;
+  line-height: 3rem;
+  font-family: "Playfair", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;  
+}
+
+.offre-left p{
+    color: #676f7e;
+    line-height: 1.625;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;   
+}
+
+/* LIST */
+.offre-left ul,
+.offre-card ul {
+    list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.offre-left li,
+.offre-card li {
+    color: #676f7e;
+    font-size: 15px;
+    line-height: 1.25rem;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+  margin-bottom: 8px;
+}
+
+.offre-card li i{
+     color: #d2962d;
+    font-size: 20px;
+}
+
+.offre-left li i{
+    color: #d2962d;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+/* CARD */
+.offre-card {
+  background: #f4f3f0;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e5e2dc;
+  box-shadow: 0 2px 20px -4px #11172214;
+}
+
+.offre-card h6{
+  margin-top: 8px;
+  color: #151c28;
+  font-size: 2rem;
+  line-height: 2rem;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: initial;
+}
+
+.offre-card p{
+  margin-top: 10px;
+  color: #676f7e;
+  line-height: 1.625;
+  font-family: "Source Sans 3", sans-serif;
+}
+
+.offre-card.small {
+  max-width: 42rem;
+  margin: 20px auto;
+}
+
+.title-small{
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  color: #151c28;
+   font-family: "Playfair", serif;
+  font-weight: 300;
+}
+
+.small p{
+    color: #676f7e;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    line-height: 1.625;
+}
+
+/* PRICE */
+.price-title {
+  font-size: 0.9rem;
+  color: #676f7e;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  margin-bottom: .5rem;
+  text-align: center;
+}
+
+.offre-card h3 {
+  color: #151c28;
+  font-size: 3.5rem;
+  line-height: 1;
+  font-weight: 700;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-variation-settings:
+    "wdth" 100;
+  font-style: initial;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.price-desc {
+  color: #676f7e;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  margin-top: .3rem;
+  font-family: "Source Sans 3", sans-serif;
+  text-align: center;
+}
+
+.desc-indi{
+    color: #676f7e;
+    line-height: 1.625;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+.card-list {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-top: 1px solid #e5e2dc;
+}
+
+.card-list p{
+    margin-top: 1.5rem;
+}
+
+.card-list p span{
+  margin-left: 10px;
+  color: #676f7e;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-family: "Source Sans 3", sans-serif;
+}
+
+.card-list p i{
+    color: #d2962d;
+    font-size: 18px;
+}
+
+/* BADGE */
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #d2962d1a;
+  color: #d2962d;
+  border-radius: 20px;
+  font-size: 15px;
+  line-height: 1.25rem;
+  font-family: "Source Sans 3", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  margin-bottom: 10px;
+}
+
+.badge i{
+    font-size: 17px;
+}
+
+/* BUTTON */
+.btn-primary {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #d2962d;
+  color: #111722;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 18px;
+  line-height: 1.25rem;
+  font-family: "Source Sans 3", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .offre-container {
+    grid-template-columns: 1fr;
+  }
+}

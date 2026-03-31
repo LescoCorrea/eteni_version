@@ -1,0 +1,122 @@
+/* FOOTER */
+.footer {
+  background: #0a0618;
+  color: white;
+  padding: 80px 20px 30px;
+}
+
+/* CONTAINER */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: space-between;
+  max-width: 1500px;
+  margin: auto;
+  padding: 15px 20px;
+  gap: 60px;
+  margin-bottom: 40px;
+}
+
+/* COLUMN */
+.footer-col h4 {
+   color: #f6f4ee;
+  font-family: "Playfair Display", serif;
+  font-weight: 200;
+  letter-spacing: .025em;
+  font-size: 18px;
+  line-height: 2rem;
+  margin-bottom: 11px;
+}
+
+/* LOGO */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  text-decoration: none;
+  color: white;
+  margin-bottom: 15px;
+  font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.gold-footer {
+  color: #d2962d;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+/* TEXT */
+.footer-text {
+  color: #f6f4ee80;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  opacity: 0.6;
+  line-height: 1.5;
+}
+
+/* LINKS */
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li {
+  color: #f6f4ee80;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  opacity: 0.6;
+  line-height: 1.5;
+}
+
+.footer-col a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.ft-col a{
+  color: #f6f4ee80;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  opacity: 0.6;
+  line-height: 1.5;
+}
+
+.footer-col a:hover {
+  color: #d4af37;
+}
+
+/* BOTTOM */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  text-align: center;
+  padding-top: 20px;
+  font-size: 0.85rem;
+  opacity: 0.5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
