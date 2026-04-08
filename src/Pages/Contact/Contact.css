@@ -1,0 +1,175 @@
+
+.content-title-contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.sb-contact{
+    text-align: center;
+}
+
+.vision-title{
+    margin-top: -15px;
+}
+
+.par-contact{
+    text-align: center;
+    margin-top: -20px;
+    margin-bottom: 25px;
+    color: #676f7e;
+    font-size: 16px;
+    line-height: 1.75rem;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+.contact-flex {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px;
+  margin-left: 200px;
+  margin-right: 50px;
+}
+
+/* CHAQUE BLOC */
+.contact-box {
+  flex: 1;
+}
+
+/* FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.con-form-input{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* INPUTS */
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.vh-inp{
+    width: 100%;
+}
+
+/* BUTTON */
+.form-button {
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* TEXTE */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-info h2{
+    font-size: 30px;
+    line-height: 2rem;
+    color: #151c28;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    margin-bottom: 1.5rem;
+}
+
+.cont-volotaire{
+    padding: 1.5rem;
+    background-color: #f4f3f0;
+    border: 1px solid #e5e2dc;
+    border-radius: 6px;
+    max-width: 400px;
+}
+
+.cont-volotaire h6{
+    font-size: 20px;
+    line-height: 2rem;
+    color: #151c28;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.cont-volotaire p{
+   font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    color: #676f7e;
+    font-size: .875rem;
+    line-height: 1.25rem; 
+}
+
+.con-frm span{
+    background-color: #d2962d1a;
+    border-radius: .25rem;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    color: #d2962d;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.nom-info h6{
+    color: #676f7e;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    font-size: .875rem;
+    line-height: 1.25rem;
+    margin-bottom: .25rem;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+}
+
+.nom-info span{
+    color: #151c28;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.limit-ctn{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-flex {
+    flex-direction: column;
+  }
+}

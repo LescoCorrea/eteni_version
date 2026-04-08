@@ -1,0 +1,165 @@
+
+
+/* PRINCIPES */
+.charte-principes {
+  padding: 80px 20px;
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  background-color: #f9f8f6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.charte-card {
+  background: #f4f3f0;
+  padding: 2rem;
+  border-radius: 6px;
+  border: 1px solid #e5e2dc;
+  transition: 0.3s;
+  box-shadow: 0 2px 20px -4px #11172214;
+}
+
+.charte-card:hover {
+  transform: translateY(-5px);
+}
+
+.charte-card h3{
+    color: #151c28;
+    font-size: 1.55rem;
+    line-height: 1.75rem;
+    margin-bottom: .75rem;
+     font-family: "Playfair", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100; 
+}
+
+.charte-card p{
+    color: #676f7e;
+    font-size: .875rem;
+    line-height: 1.25rem;
+}
+
+.icon {
+  background-color: #d2962d1a;
+  border-radius: 9999px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  color: #d2962d;
+  width: 3.5rem;
+  height: 3.5rem;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+/* VISION */
+.charte-vision {
+  padding: 80px 20px;
+  background: #0f172a;
+  color: white;
+}
+
+.vision-title {
+    font-family: "Playfair", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100; 
+  font-size: 45px;
+  line-height: 3rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.vision-list {
+  max-width: 880px;
+  margin: auto;
+}
+
+.vision-item {
+  background: #f6f4ee0d;
+  padding: 1.25rem;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  gap: 1rem;
+  color: #f6f4eecc;
+  font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    align-items: center;
+}
+
+.vision-item span{
+    margin-left: 10px;
+}
+
+.vision-item i {
+    color: #d2962d;
+    width: 1.5rem;
+    font-size: 20px;
+}
+
+/* SIGNATURE */
+.charte-signature {
+  padding: 80px 20px;
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+  background: #eeece8;
+}
+
+.charte-signature h2{
+    text-align: center;
+    color: #151c28;
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    margin-bottom: 1.5rem;
+    font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.charte-signature p{
+    text-align: center;
+    color: #676f7e;
+    line-height: 1.625;
+    margin-bottom: 2rem;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.charte-signature strong{
+   color: #151c28;
+   font-weight: 600; 
+}
+
+.quote {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+}
+
+.quote-content{
+    color: #151c28;
+  margin-top: 20px;
+  font-style: italic;
+  background: #f4f3f0;
+  border-color: 1px solid #e5e2dc;
+  padding: 25px;
+  border-radius: 6px;
+      font-size: 1.325rem;
+    line-height: 1.85rem;
+    font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}

@@ -101,13 +101,14 @@
 .btn-secondary {
   border: 1px solid rgba(255,255,255,0.4);
   color: white;
-  padding: 14px 25px;
+  padding: 10px 25px;
   border-radius: 6px;
   text-decoration: none;
   transition: 0.3s;
   font-size: 1.125rem;
   line-height: 1.75rem;
   font-weight: 500;
+  margin-top: 10px;
 }
 
 .btn-secondary:hover {
@@ -367,18 +368,19 @@
 /* STEP NUMBER */
 .step-number {
   position: absolute;
-  top: -5px;
+  top: -6px;
   right: -5px;
   background: #d2962d;
   color: black;
   font-size: 0.8rem;
-  font-weight: bold;
+  font-weight: 500;
   width: 25px;
   height: 25px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 15px;
 }
 
 /* TEXT */

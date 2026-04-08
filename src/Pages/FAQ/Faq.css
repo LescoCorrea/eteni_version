@@ -1,0 +1,135 @@
+/* ===== SECTION FAQ ===== */
+.faq-section {
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  background: #f9fafb;
+}
+
+.faq-section > div {
+  width: 100%;
+  max-width: 800px;
+}
+
+/* ===== TITRES CATÉGORIES ===== */
+.ti-faq {
+  font-size: 30px;
+  line-height: 2rem;
+  font-weight: 600;
+  margin: 40px 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #151c28;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.ti-faq i{
+  color: #d2962d;
+}
+
+/* ===== ITEM ===== */
+.faq-item {
+  background: #f4f3f0;
+  border: 1px solid #e5e2dc;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+/* ===== QUESTION ===== */
+.faq-question {
+  width: 100%;
+  padding: 18px 20px;
+  border: none;
+  background: none;
+  font-size: 20px;
+  font-weight: 600;
+  color: #151c28;
+  cursor: pointer;
+  font-family: "Playfair", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  text-align: left;
+}
+
+.faq-question:hover{
+  color: #d2962d;
+}
+
+/* ===== ICON ===== */
+.ic-faq i {
+  font-size: 22px;
+  display: inline-block;
+  display: inline-block;
+}
+
+/* Quand actif → rotation */
+.faq-item.active .ic-faq i {
+  transform: rotate(180deg);
+}
+
+/* ===== ANSWER ===== */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+
+  transition: all 0.3s ease;
+
+  /* 🔥 empêche l’élargissement */
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+/* ===== ACTIVE ===== */
+.faq-item.active .faq-answer {
+  max-height: 500px; /* augmente si texte long */
+  padding: 15px 20px;
+}
+
+/* ===== ROTATION ICON ===== */
+.faq-item.active .ic-faq i {
+  transform: rotate(180deg);
+}
+
+/* ===== HOVER ===== */
+.faq-item:hover {
+  border-color: #d1d5db;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .faq-section {
+    padding: 60px 15px;
+  }
+
+  .faq-question {
+    font-size: 15px;
+  }
+
+  .faq-answer {
+    font-size: 13px;
+  }
+}

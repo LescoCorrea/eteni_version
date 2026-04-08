@@ -29,6 +29,10 @@ const Navbar = () => {
             Comment ça marche 
           </Link>
 
+          <Link to="/charte" className={location.pathname === "/charte" ? "active" : ""}>
+            CHARTE & VALEURS
+          </Link>
+
           <Link to="/faq" className={location.pathname === "/faq" ? "active" : ""}>
             FAQ
           </Link>
@@ -44,10 +48,10 @@ const Navbar = () => {
 
         {/* Auth */}
         <div className="auth-buttons">
-          <Link to="/login" className="login">
+          <Link to="/connexion" className="login">
             Connexion
           </Link>
-          <Link to="/signup" className="signup">
+          <Link to="/inscription" className="signup">
             Inscription
           </Link>
         </div>

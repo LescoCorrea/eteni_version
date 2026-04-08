@@ -25,7 +25,7 @@ export default function Accueil() {
           <p className="hero-description">
            Notre réseau d'avocats accompagne les communautés africaines dans toutes leurs démarches juridiques — droit pénal,
             famille, mineurs et travail — grâce à un système de mutualisation solidaire et une rémunération forfaitaire.
-          </p>
+          </p> 
 
           <div className="hero-buttons">
             <Link to="/avocats" className="btn-primary">
