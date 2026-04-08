@@ -24,7 +24,7 @@ export default function Propos() {
         </p>
       </section>
 
-      {/* MISSION */}
+      {/* MISSION */} 
       <section className="propos-section">
         <div className="propos-container-hero">
 

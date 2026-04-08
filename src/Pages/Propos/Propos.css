@@ -257,3 +257,18 @@
     font-size: .875rem;
     line-height: 1.25rem;
 }
+
+@media (max-width: 992px) {
+  .propos-container-hero {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .propos-text {
+    width: 100%;
+  }
+
+  .stats {
+    width: 100%;
+  }
+}
